@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage</title>
+</head>
+
+<body>
+
+</body>
+<script>
+    console.log(window.localStorage);
+    window.localStorage.setItem("count","15")
+    var ar = [10,20,30]
+    window.localStorage.setItem("myarr",ar)
+    var str1 = window.localStorage.getItem("myarr")
+    console.log(typeof(str1));
+    window.localStorage.setItem("urarr",JSON.stringify(ar))
+    var str2 = window.localStorage.getItem("urarr")
+    str2 = JSON.parse(str2)
+    console.log(typeof(str2));
+    console.log(str2);
+    
+
+
+    
+</script>
+
+</html>
